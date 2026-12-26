@@ -8,11 +8,12 @@ Stratus is a local cloud management control plane for QEMU virtual machines and 
 
 - [Official technical documentation (Markdown)](DOCUMENTATION.md)
 - [Official technical documentation (PDF)](Stratus_CMS_Documentation.pdf)
+- [User manual](docs/USER_MANUAL.md)
 - [Project presentation](Stratus%20%E2%80%94%20Cloud%20Management%20System.pptx)
 
 ## Source code
 
-The complete source package is provided as [stratus-cloud-management-system.zip](stratus-cloud-management-system.zip).
+The complete source package is provided in the [cms/](cms/) directory.
 
 ## Stack
 
