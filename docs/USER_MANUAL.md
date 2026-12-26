@@ -94,7 +94,6 @@ sudo apt update
 sudo apt install -y python3 python3-venv python3-pip qemu-system-x86 qemu-utils docker.io
 sudo usermod -aG docker "$USER"   # log out and back in after this change
 
-cd cms
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -104,7 +103,6 @@ python run.py
 ### 3.2 Windows (PowerShell)
 
 ```powershell
-cd cms
 py -m venv .venv
 .venv\Scripts\Activate.ps1
 py -m pip install -r requirements.txt
@@ -504,7 +502,7 @@ Copy `.env.example` as a reference and export variables in your shell before lau
 Windows PowerShell example:
 
 ```powershell
-$env:CMS_DOCKERFILE_ROOT = "C:\Projects\Cloud Project\cms\dockerfiles"
+$env:CMS_DOCKERFILE_ROOT = "C:\Projects\Cloud Project\cloud-management-system-stratus\dockerfiles"
 python run.py
 ```
 

@@ -6,14 +6,14 @@ Stratus is a local cloud management control plane for QEMU virtual machines and 
 
 ## Documentation
 
-- [Official technical documentation (Markdown)](DOCUMENTATION.md)
-- [Official technical documentation (PDF)](Stratus_CMS_Documentation.pdf)
+- [Official technical documentation (Markdown)](docs/DOCUMENTATION.md)
+- [Official technical documentation (PDF)](docs/Stratus_CMS_Documentation.pdf)
 - [User manual](docs/USER_MANUAL.md)
-- [Project presentation](Stratus%20%E2%80%94%20Cloud%20Management%20System.pptx)
+- [Project presentation](docs/Stratus%20%E2%80%94%20Cloud%20Management%20System.pptx)
 
 ## Source code
 
-The complete source package is provided in the [cms/](cms/) directory.
+The application source is in the [cms/](cms/) package, with entry points `run.py` and `cli.py` at the repository root.
 
 ## Stack
 
@@ -21,10 +21,9 @@ Python 3.12 · Flask 3 · SQLite (WAL) · QEMU · Docker Engine · psutil · PyY
 
 ## Quick start
 
-From the extracted project directory:
+From the repository root:
 
 ```bash
-cd cms
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -35,7 +34,7 @@ Open http://127.0.0.1:5000. Docker and QEMU must be installed separately for the
 
 ## Testing
 
-The supplied documentation reports 46 automated tests passing. Run `python -m pytest -v` from the `cms/` directory to verify the current checkout.
+The supplied documentation reports 46 automated tests passing. Run `python -m pytest -v` from the repository root to verify the current checkout.
 
 ## Security
 

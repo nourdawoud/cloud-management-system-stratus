@@ -104,7 +104,6 @@ sudo apt update
 sudo apt install -y python3 python3-venv python3-pip qemu-system-x86 qemu-utils docker.io
 sudo usermod -aG docker "$USER"   # log out/in after adding group membership
 
-cd cms
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -116,7 +115,6 @@ Open `http://127.0.0.1:5000`. Stop with `Ctrl+C`.
 ### 3.3 Windows PowerShell
 
 ```powershell
-cd cms
 py -m venv .venv
 .venv\Scripts\Activate.ps1
 py -m pip install -r requirements.txt
@@ -153,7 +151,7 @@ Built-in limits: maximum 16 vCPUs, 32768 MB memory and 500 GB disk. Default CPU 
 
 ## 5. Interactive Terminal CLI
 
-Run `python cli.py` from the `cms/` directory. The 13-option interactive menu calls the same service layer and SQLite database as the web interface. It covers VM create/config/list/start/stop, Dockerfile create, image build/list/search, Docker Hub search/pull, and container list/stop.
+Run `python cli.py` from the repository root. The 13-option interactive menu calls the same service layer and SQLite database as the web interface. It covers VM create/config/list/start/stop, Dockerfile create, image build/list/search, Docker Hub search/pull, and container list/stop.
 
 ## 6. REST API Reference
 
@@ -205,7 +203,7 @@ All endpoints return a consistent JSON envelope:
 
 ## 8. Automated Testing & Verification Results
 
-Run from the `cms/` directory:
+Run from the repository root:
 
 ```bash
 source .venv/bin/activate
@@ -226,7 +224,7 @@ The supplied project documentation records **46 passed, 0 failed** (Python 3.12.
 
 | Issue | Resolution |
 |---|---|
-| `ModuleNotFoundError: No module named 'cms'` during pytest | Run `python -m pytest -v` from the `cms/` directory. |
+| `ModuleNotFoundError: No module named 'cms'` during pytest | Run `python -m pytest -v` from the repository root. |
 | Docker CLI or daemon unavailable | Install Docker, start the daemon or Docker Desktop, and verify with `docker info`. |
 | QEMU binary missing | Install `qemu-system-x86` and `qemu-utils`, or configure the binary paths. |
 | KVM unavailable | QEMU can use slower TCG software emulation. |
